@@ -1,4 +1,5 @@
-Veebiarendus 2016
+Veebiarendus 2016 Ken Aonurm ja Kert Kulp
+
 Sait asub http://greeny.cs.tlu.ee/~kertkul/wordpress/
 
 >Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
