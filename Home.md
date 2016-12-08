@@ -1,5 +1,5 @@
 Veebiarendus 2016
-
+Sait asub http://greeny.cs.tlu.ee/~kertkul/wordpress/
 
 >Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
 
